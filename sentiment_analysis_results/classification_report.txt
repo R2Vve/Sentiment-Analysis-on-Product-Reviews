@@ -1,0 +1,26 @@
+
+Logistic Regression:
+Accuracy: 0.9262
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.83      0.66      0.74     16407
+           1       0.94      0.97      0.96     88756
+
+    accuracy                           0.93    105163
+   macro avg       0.88      0.82      0.85    105163
+weighted avg       0.92      0.93      0.92    105163
+
+
+Naive Bayes:
+Accuracy: 0.8818
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.90      0.27      0.42     16407
+           1       0.88      0.99      0.93     88756
+
+    accuracy                           0.88    105163
+   macro avg       0.89      0.63      0.68    105163
+weighted avg       0.88      0.88      0.85    105163
+
